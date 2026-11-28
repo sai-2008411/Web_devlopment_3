@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio | Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="top">
+
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#top" class="logo">My Portfolio</a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="container hero-container">
+        <div class="hero-text">
+          <h1 class="hero-greeting">Hi, I am</h1>
+          <h2 class="hero-role">Full Stack Developer</h2>
+          <p class="hero-subtitle">Building modern web applications with MERN stack.</p>
+        </div>
+
+        <div class="hero-avatar-wrapper">
+          <div class="hero-avatar" title="John Doe - Full Stack Developer">
+
+            <svg viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Developer Avatar Illustration">
+
+              <circle cx="120" cy="120" r="115" fill="#C7DFFE" />
+
+              <circle cx="105" cy="115" r="95" fill="#D6E8FF" />
+              
+              <path d="M35 205 C35 170, 75 155, 120 155 C165 155, 205 170, 205 205 L205 235 L35 235 Z" fill="#467599" />
+
+              <path d="M120 235 L85 162 C60 166, 35 178, 35 205 L35 235 Z" fill="#467599" />
+              <path d="M120 235 L155 162 C180 166, 205 178, 205 205 L205 235 Z" fill="#3B6586" />
+              <polygon points="94,160 120,235 80,192 90,180 82,172" fill="#335977" />
+              <polygon points="146,160 120,235 160,192 150,180 158,172" fill="#2A4C66" />
+
+              <polygon points="95,157 145,157 120,235" fill="#FFFFFF" />
+
+              <polygon points="95,157 120,175 104,187 92,167" fill="#F1F5F9" />
+              <polygon points="145,157 120,175 136,187 148,167" fill="#E2E8F0" />
+
+              <polygon points="113,174 127,174 124,184 116,184" fill="#D96B6B" />
+              <polygon points="116,184 124,184 130,222 120,235 110,222" fill="#E57A7A" />
+
+              <path d="M104 132 L136 132 L136 160 L120 174 L104 160 Z" fill="#FCD3C1" />
+              <path d="M104 132 L136 132 L136 146 C125 152, 115 152, 104 146 Z" fill="#F4BFA9" />
+
+              <circle cx="82" cy="102" r="10" fill="#FCD3C1" />
+              <circle cx="158" cy="102" r="10" fill="#F8C2AC" />
+
+              <path d="M84 74 C84 55, 156 55, 156 74 L156 108 C156 130, 138 142, 120 142 C102 142, 84 130, 84 108 Z" fill="#FFD9C8" />
+
+              <path d="M120 58 C142 58, 156 64, 156 74 L156 108 C156 130, 138 142, 120 142 Z" fill="#FBC8B3" />
+
+              <path d="M80 94 L80 72 C80 50, 98 44, 122 44 C144 44, 154 50, 156 58 C164 58, 168 64, 168 74 L168 94 L156 94 L156 78 C142 82, 114 82, 94 76 L94 94 Z" fill="#2A465E" />
+              <path d="M135 45 C148 47, 154 52, 156 58 C164 58, 168 64, 168 74 L168 94 L156 94 L156 78 C148 80, 142 80, 135 80 Z" fill="#1F3649" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <p class="about-text">
+          Hello! My name is John Doe, and I am currently learning web development. This is my first portfolio website where I showcase my passion for creating interactive and responsive web pages. I am a student at KR Mangalam University, pursuing a B.Tech degree, and I am deeply interested in technology and coding. I love exploring new skills every day, and I always aim to improve my knowledge in the field of web development. With a hardworking and consistent mindset, I am determined to grow as a developer and build creative projects that make a real impact.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title">My Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-card" data-skill="HTML5 — Semantic markup, accessible forms, and clean document structure.">
+            <h3>HTML</h3>
+            <span>Beginner</span>
+          </div>
+          <div class="skill-card" data-skill="CSS3 — Flexbox, Grid, responsive layouts, transitions, and keyframe animations.">
+            <h3>CSS</h3>
+            <span>Beginner</span>
+          </div>
+          <div class="skill-card" data-skill="JavaScript — DOM manipulation, event handling, interactive UI logic, and ES6+.">
+            <h3>JavaScript</h3>
+            <span>Learning</span>
+          </div>
+        </div>
+        <p id="skill-detail" class="skill-detail-banner" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">My Projects</h2>
+        <div class="projects-list">
+          <article class="project-card" data-title="Project 1" data-desc="A simple HTML & CSS webpage featuring semantic structure, responsive flexbox layouts, and smooth hover transitions.">
+            <h3>Project 1</h3>
+            <p>A simple HTML &amp; CSS webpage.</p>
+            <span class="project-hint">Click to preview details</span>
+          </article>
+
+          <article class="project-card" data-title="Project 2" data-desc="Another awesome mini project built with HTML, CSS, and interactive JavaScript DOM events for dynamic user feedback.">
+            <h3>Project 2</h3>
+            <p>Another awesome mini project.</p>
+            <span class="project-hint">Click to preview details</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <h2 class="section-title">Contact Me</h2>
+
+        <div class="contact-card">
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">Name:</label>
+              <input type="text" id="name" name="name" placeholder="Enter your name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="Enter your email" required />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message:</label>
+              <textarea id="message" name="message" rows="4" placeholder="Write your message" required></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">Send</button>
+            <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <a href="#top" id="back-to-top" class="back-to-top" aria-label="Back to Top">
+    &uarr; Back to Top
+  </a>
+
+  <div id="project-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <button type="button" id="modal-close" class="modal-close" aria-label="Close modal">&times;</button>
+      <h3 id="modal-title">Project Title</h3>
+      <p id="modal-desc">Project description goes here.</p>
+    </div>
+  </div>
+
+  <script>
+    const skillCards = document.querySelectorAll('.skill-card');
+    const skillDetail = document.getElementById('skill-detail');
+
+    skillCards.forEach(card => {
+      card.addEventListener('click', () => {
+        skillCards.forEach(c => c.classList.remove('active'));
+        card.classList.add('active');
+        skillDetail.textContent = card.dataset.skill;
+        skillDetail.classList.add('visible');
+      });
+    });
+
+    const modal = document.getElementById('project-modal');
+    const modalTitle = document.getElementById('modal-title');
+    const modalDesc = document.getElementById('modal-desc');
+    const modalClose = document.getElementById('modal-close');
+
+    document.querySelectorAll('.project-card').forEach(card => {
+      card.addEventListener('click', () => {
+        modalTitle.textContent = card.dataset.title;
+        modalDesc.textContent = card.dataset.desc;
+        modal.classList.add('open');
+      });
+    });
+
+    modalClose.addEventListener('click', () => modal.classList.remove('open'));
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) modal.classList.remove('open');
+    });
+
+    const contactForm = document.getElementById('contact-form');
+    const formFeedback = document.getElementById('form-feedback');
+
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+
+      if (!name || !email || !message) {
+        formFeedback.textContent = 'Please fill out all fields before sending.';
+        formFeedback.className = 'form-feedback error';
+        return;
+      }
+
+      formFeedback.textContent = `Thanks, ${name}! Your message has been sent.`;
+      formFeedback.className = 'form-feedback success';
+      contactForm.reset();
+    });
+
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-links a');
+
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 120;
+        if (window.scrollY >= sectionTop) {
+          current = section.getAttribute('id');
+        }
+      });
+
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === `#${current}`) {
+          link.classList.add('active');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
